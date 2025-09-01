@@ -19,3 +19,7 @@ El código imprime en consola vía print().
 ✅ Latitud y longitud actual
 ✅ Rumbo magnético hacia tu destino (para tu brújula manual)
 ✅ Distancia en metros o km
+
+
+Cálculo de deriva magnética
+https://www.ngdc.noaa.gov/geomag/calculators/magcalc.shtml?
