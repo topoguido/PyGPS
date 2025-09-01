@@ -21,5 +21,5 @@ El código imprime en consola vía print().
 ✅ Distancia en metros o km
 
 
-Cálculo de deriva magnética
+Cálculo de deriva magnética (super importante)
 https://www.ngdc.noaa.gov/geomag/calculators/magcalc.shtml?
